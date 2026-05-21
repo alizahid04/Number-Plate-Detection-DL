@@ -1,0 +1,5 @@
+train: C:/Users/az106/Deep Learning/Dl_Project/train/images
+val: C:/Users/az106/Deep Learning/Dl_Project/val/images
+
+nc: 1
+names: ['license_plate']
